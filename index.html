@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+</head>
+<body>
+    <nav id="desktop-nav">
+        <div class="logo">Simmi Singh</div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">Simmi Singh</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="Togglemenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="#about" onclick="Togglemenu()">About</a></li>
+                <li><a href="#skills" onclick="Togglemenu()">Skills</a></li>
+                <li><a href="#Projects" onclick="Togglemenu()">Projects</a></li>
+                <li><a href="#Contact" onclick="Togglemenu()">Contact</a></li>   
+            </div>
+        </div>
+    </nav>
+    <section id ="profile">
+        <div class="section_pic-container">
+            <img src="Assests/image logo.jpg" alt="Simmi Singh profile picture">
+        </div>
+        <div class="section_text">
+            <p class="section_text_p1">Hello, I'm</p>
+            <h1 class="title">Simmi Singh</h1>
+            <p class="section_text_p2">Frontend Developer</p>
+            <div class="btn-container">
+                <button class="btn btn-color-2"
+                 onclick="window.open('Assests/my resume.pdf')"
+                >Download CV</button>
+                <button class="btn btn-color-1"
+                 onclick="location.href='./#contact'"
+                >Contact Info</button>
+            </div>
+            <div id="social-container">
+                <img src="Assests/linkedn logo.jpg" 
+                alt="My LinkedIn Profile"
+                class="icon"
+                onclick="location.href='https://www.linkedin.com/in/simmi-singh-b44689330/'"
+                />
+                <img src="Assests/github logo.jpg" 
+                alt="My Github Profile"
+                class="icon"
+                onclick="location.href='https://github.com/simmisingh235'"/>
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <p class="section_text_p1">Get To Know More</p>
+        <h1 class="title">About Me</h1>
+        <div class="section-container">
+            <div class="section_pic-container">
+                <img src="./Assests/image logo2.jpg" alt="Profile Picture" class="about-pic"/>
+            </div>
+            <div class="about-details-container">
+                <div class="about-container">
+                    <div class="details-container">
+                        <img src="./Assests/experience logo.jpg" 
+                        alt="Experience icon"
+                         class="icon"/>
+                        <h3>Experience</h3>
+                        <p>Fresher<br />Learning Frontend Development<br/>:HTML,CSS,JavaScript(responsive design,DOM manipulation)<br/> 
+                         Learning Programming in C++ and JAVA with focus on OOP and basic algorithms</p>
+                    </div>
+                    <div class="details-container">
+                        <img src="./Assests/education logo.jpg" alt="Education icon" class="icon"/>       
+                        <h3>Education </h3>
+                        <p>BTECH CSE(currently in IIyr)-Haridwar University(2024-28) <br /> Senior SEcondary(12th,PCM)-Heritage International School,CBSE(2024) <br /> Secondary(10th)-Scared Heart School,ICSE(2022)</p>            
+                    </div>
+                </div>
+                <div class="text-container">
+                    <p>I am a 2nd-year B.Tech Computer Science student passionate about frontend development. I am actively learning HTML, CSS, and JavaScript to build responsive and interactive web applications. Alongside, I am strengthening my problem-solving skills by studying Data Structures and Algorithms (DSA) in C++ and Java. I’m eager to apply my knowledge through real-world projects and internships, and continuously grow as a software developer.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <img src="./Assests/arrowlogo.png" 
+        alt="Arrow icon" 
+        class="icon arrow" 
+        onclick="location.href='./#skills'"
+        />
+    </section>
+    
+     <section id="skills">
+        <p class="section_text_p1">Explore My</p>
+        <h1 class="title">Skills</h1>
+        <div class="skills-details-container">
+            <div class="about-container">
+                   <div class="details-container">
+                    <h2 class="skills-sub-title">Technical Skills</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>HTML</h3>
+                                <P>Experienced</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>CSS</h3>
+                                <P>Intermediate</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>JAVASCRIPT</h3>
+                                <P>Basic</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>C++</h3>
+                                <P>Intermediate</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>JAVA</h3>
+                                <P>Intermediate</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>Git</h3>
+                                <P>Intermediate</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>GitHub</h3>
+                                <P>Intermediate</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>VSCode</h3>
+                                <P>Intermerdiate</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>Canva</h3>
+                                <P>Intermerdiate</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>Learning DSA</h3>
+                                <P>Basic</P>
+                            </div>
+                        </article> 
+                    </div>
+                </div>
+                
+                   <div class="details-container">
+                    <h2 class="skills-sub-title">Bonus Skills</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>Communication skills</h3>
+                                <P>Experienced</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>Content Creation</h3>
+                                <P>Experienced</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>Problem Solving</h3>
+                                <P>Intermediate</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>Time Management</h3>
+                                <P>Experienced</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>Decision Making</h3>
+                                <P>Intermediate</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>TeamWork & Collaboration</h3>
+                                <P>Intermerdiate</P>
+                            </div>
+                        </article>
+                         <article>
+                            <img src="./Assests/checkmarklogo.png" 
+                            alt="Experience icon" 
+                            class="icon"/>
+                            <div>
+                                <h3>Adaptability</h3>
+                                <P>Experienced</P>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>   
+        </div>   
+        <img src="./Assests/arrowlogo.png" 
+        alt="Arrow icon" 
+        class="icon arrow" 
+        onclick="location.href='./#project'"
+        />   
+       </section>
+    <section id="Projects">
+        <p class="section_text_p1">Browse My Recent</p>
+        <h1 class="title">Projects</h1>
+        <div class="skills-details-container">
+            <div class="about-container">
+            <div class="details-container color-container">
+                <div class="article-container">
+                    <img src="./Assests/project1.jpg" 
+                    alt="project1" 
+                    class="project-img"
+                    />
+                </div>
+                <h2 class="skills-sub-title project-title">Project One</h2>
+                <div class="btn-container">
+                    <button
+                    class="btn btn-color-2 project-btn"
+                    onclick="location.href='https://github.com/simmisingh235'"> 
+                    Github
+                    </button>
+                    <button
+                    class="btn btn-color-2 project-btn"
+                    onclick="location.href='https://github.com/simmisingh235'"> 
+                    Live Demo
+                    </button>
+                </div>
+            </div>
+             <div class="details-container color-container">
+                <div class="article-container">
+                    <img src="./Assests/project1.jpg" 
+                    alt="project2" 
+                    class="project-img"
+                    />
+                </div>
+                <h2 class="skills-sub-title project-title">Project Two</h2>
+                <div class="btn-container">
+                    <button
+                    class="btn btn-color-2 project-btn"
+                    onclick="location.href='https://github.com/simmisingh235'"> 
+                    Github
+                    </button>
+                    <button
+                    class="btn btn-color-2 project-btn"
+                    onclick="location.href='https://github.com/simmisingh235'"> 
+                    Live Demo
+                    </button>
+                </div>
+            </div>
+             <div class="details-container color-container">
+                <div class="article-container">
+                    <img src="./Assests/project1.jpg" 
+                    alt="project3" 
+                    class="project-img"
+                    />
+                </div>
+                <h2 class="skills-sub-title project-title">Project Three</h2>
+                <div class="btn-container">
+                    <button
+                    class="btn btn-color-2 project-btn"
+                    onclick="location.href='https://github.com/simmisingh235'"> 
+                    Github
+                    </button>
+                    <button
+                    class="btn btn-color-2 project-btn"
+                    onclick="location.href='https://github.com/simmisingh235'"> 
+                    Live Demo
+                    </button>
+                </div>
+            </div>
+        </div>
+        </div>
+         <img src="./Assests/arrowlogo.png" 
+        alt="Arrow icon" 
+        class="icon arrow" 
+        onclick="location.href='./#project'"
+        />   
+    </section>
+    <section id="Contact">
+        <p class="section_text_p1">Get in Touch</p>
+        <h1 class="title">Contact Me</h1>
+        <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+                <img src="./Assests/email logo.png"
+                 alt="Email icon"
+                 class="icon contact-icon Email-icon"
+                 />
+                 <p><a href="https://mail.google.com/mail/u/0/#inbox?compose=new">singhsimmi047@gmail.com</a>
+                </p>
+            </div>
+         <div class="contact-info-container">
+                <img src="./Assests/linkedn logo.jpg"
+                 alt="LinkedIn icon"
+                 class="icon contact-icon"
+                 />
+                 <p><a href="https://www.linkedin.com/in/simmi-singh-b44689330/">LinkedIn</a></p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <nav>
+            <div class="nav-links-container">
+               <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>  
+            </div>
+        </nav>
+        <p>Copyright &#169; 2025 simmi singh. All Rights Reserved.</p>
+    </footer>
+     <script src="script.js"></script>
+    
+</body>
+</html>
